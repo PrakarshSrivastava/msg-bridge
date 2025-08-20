@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  hello:
+    build:
+      context: ..
+      dockerfile: services/hello/Dockerfile
+    ports:
+      - "3000:8000"
